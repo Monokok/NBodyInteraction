@@ -1,0 +1,11 @@
+Time = 26.416 s
+Object number 1: (-45.7013, -5.65166)
+Object number 2: (46.3797, -89.3893)
+Object number 3: (-46.5852, -61.5205)
+Object number 4: (-66.3288, -113.634)
+Object number 5: (82.4746, 53.5186)
+Object number 6: (-34.5818, -103.937)
+Object number 7: (47.9195, -133.03)
+Object number 8: (-90.8681, -109.018)
+Object number 9: (-31.3267, -30.5841)
+Object number 10: (-1.27757, -43.6037)
